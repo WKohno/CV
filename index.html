@@ -1,357 +1,131 @@
-
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Wataru Kohno — CV</title>
-  <style>
-    :root {
-      --bg: #0b1020;
-      --card-bg: rgba(255, 255, 255, 0.03);
-      --text-main: #e9ecf1;
-      --text-muted: #b8c0d0;
-      --accent: #6ee7ff;
-      --border: rgba(255, 255, 255, 0.12);
-      --radius: 16px;
-      --max-width: 850px;
-    }
- 
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at 15% 10%, rgba(110,231,255,0.1), transparent 40%), var(--bg);
-      color: var(--text-main);
-      line-height: 1.6;
-    }
- 
-    .wrap { max-width: var(--max-width); margin: 0 auto; padding: 60px 24px; }
- 
-    header { text-align: center; margin-bottom: 50px; }
-    .avatar { width: 120px; height: 120px; border-radius: 50%; border: 1px solid var(--accent); padding: 4px; margin-bottom: 20px; }
-    h1 { margin: 0; font-size: 36px; letter-spacing: -0.02em; }
-    .title-sub { margin: 8px 0 20px; color: var(--accent); font-size: 1.2rem; font-weight: 500; }
- 
-    .meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; font-size: 14px; color: var(--text-muted); }
-    .meta a { color: var(--text-main); text-decoration: none; border-bottom: 1px solid rgba(110,231,255,0.3); transition: 0.2s; }
-    .meta a:hover { color: var(--accent); border-bottom-color: var(--accent); }
- 
-    section { margin-bottom: 50px; }
-    h2 {
-      font-size: 13px; text-transform: uppercase; letter-spacing: 0.2em;
-      color: var(--accent); border-bottom: 1px solid var(--border);
-      padding-bottom: 8px; margin-bottom: 24px;
-    }
- 
-    /* --- Tab Component --- */
-    .tab-container { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
-    .tab-nav { display: flex; border-bottom: 1px solid var(--border); background: rgba(255,255,255,0.02); overflow-x: auto; }
-    .tab-btn {
-      flex: 1; padding: 16px; border: none; background: none; color: var(--text-muted);
-      cursor: pointer; font-size: 11px; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.1em; transition: 0.3s; white-space: nowrap;
-    }
-    .tab-btn.active { color: var(--accent); background: rgba(110,231,255,0.08); box-shadow: inset 0 -2px 0 var(--accent); }
-    .tab-content { padding: 24px; display: none; min-height: 220px; }
-    .tab-content.active { display: block; animation: fadeIn 0.4s ease; }
- 
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
- 
-    /* --- Items & Cards --- */
-    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
-    .item-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
-    .item-title { font-weight: 700; font-size: 1.1rem; color: var(--text-main); text-decoration: none; transition: 0.2s; }
-    .item-title:hover { color: var(--accent); }
-    .item-venue { font-size: 13px; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
-    .item-meta { font-size: 14px; color: var(--text-muted); margin-bottom: 8px; }
- 
-    .desc { font-size: 14.5px; color: var(--text-muted); }
-    .bullets { margin: 12px 0 0 18px; padding: 0; font-size: 14px; color: var(--text-muted); }
-    .bullets li { margin-bottom: 8px; }
- 
-    .doi-link { font-size: 13px; color: var(--accent); text-decoration: none; opacity: 0.8; }
-    .doi-link:hover { opacity: 1; text-decoration: underline; }
- 
-    footer { text-align: center; padding: 60px 20px; font-size: 13px; color: var(--text-muted); opacity: 0.6; border-top: 1px solid var(--border); }
- 
-    @media (max-width: 600px) {
-      .item-header { flex-direction: column; gap: 4px; }
-      h1 { font-size: 28px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wataru Kohno — CV</title>
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f3;--surface:#fff;--ink:#0e1116;--muted:#555d6b;--line:#e2e2dc;--accent:#3b45e0;--soft:#ecedfc;--trace:59,69,224}
+:root[data-theme=dark]{--bg:#0a0c11;--surface:#12151d;--ink:#eef0f5;--muted:#a2aabb;--line:#232835;--accent:#8ea2ff;--soft:#1a2040;--trace:142,162,255}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-family:"Space Grotesk","Noto Sans JP",system-ui,sans-serif;font-weight:700;white-space:nowrap}
+nav{display:flex;gap:22px;font-size:13px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.tools{display:flex;gap:8px}
+.tools a,.tools button{font:600 12px/1 inherit;font-family:inherit;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:9px 14px;cursor:pointer;white-space:nowrap}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#fiber{position:absolute;inset:0;width:100%;height:100%;opacity:.55;-webkit-mask-image:linear-gradient(transparent 35%,#000);mask-image:linear-gradient(transparent 35%,#000)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 220px;gap:48px;align-items:center;padding-top:88px;padding-bottom:104px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);background:var(--soft);border-radius:99px;padding:5px 14px;margin-bottom:22px}
+h1{font-family:"Space Grotesk","Noto Sans JP",system-ui,sans-serif;font-size:clamp(44px,8vw,84px);line-height:1.02;letter-spacing:-.035em;margin-bottom:24px}
+.lead{font-size:16.5px;color:var(--muted);max-width:620px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.links a{font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 15px;transition:.2s}
+.links a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.links a.primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.avatar{width:220px;height:220px;object-fit:cover;border-radius:36px;border:1px solid var(--line);box-shadow:0 30px 60px -25px rgba(var(--trace),.55)}
+section{padding:84px 0 0}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:32px}
+.head span{font:600 12px/1 ui-monospace,SFMono-Regular,monospace;color:var(--accent)}
+h2{font-family:"Space Grotesk","Noto Sans JP",system-ui,sans-serif;font-size:30px;letter-spacing:-.02em;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.focus .card{display:flex;gap:16px;font-weight:600;font-size:15px}
+.focus i{font:600 12px/2 ui-monospace,monospace;font-style:normal;color:var(--accent)}
+h3{font-size:16px;line-height:1.45}
+.card ul{list-style:none;margin-top:14px;font-size:14px;color:var(--muted)}
+.card li{position:relative;padding-left:18px;margin-top:6px}
+.card li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:2px;background:var(--accent)}
+.year{display:grid;grid-template-columns:120px 1fr;gap:24px;border-top:1px solid var(--line);padding-top:28px;margin-bottom:12px}
+.year>b{font-family:"Space Grotesk",system-ui,sans-serif;font-size:34px;line-height:1;color:var(--muted);position:sticky;top:88px;align-self:start}
+.pub{display:block;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:16px;transition:.2s}
+a.pub:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(var(--trace),.6)}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;font-size:11.5px;font-weight:700;letter-spacing:.04em}
+.tags span{border-radius:6px;padding:2px 9px;background:var(--soft);color:var(--accent)}
+.tags span+span{background:none;border:1px solid var(--line);color:var(--muted)}
+.tags em{margin-left:auto;font-style:normal;font-size:16px;color:var(--accent)}
+.pub p,.card p{font-size:14px;color:var(--muted);margin-top:8px}
+.pub.pending{border-style:dashed}
+.blank{height:24px;max-width:70%;border-bottom:2px dashed var(--line)}
+.meta{font-size:13px;color:var(--accent);font-weight:600;margin-top:4px}
+a.card{display:block;transition:.2s}a.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.doi{display:block;margin-top:16px;font:12px ui-monospace,monospace;color:var(--accent)}
+.contact{margin-top:96px;background:var(--ink);color:var(--bg);border-radius:28px;padding:56px 40px;text-align:center}
+.contact p{opacity:.7;font-size:14px}
+.contact a{display:inline-block;margin-top:8px;font-family:"Space Grotesk",system-ui,sans-serif;font-size:clamp(20px,4vw,36px);font-weight:700;word-break:break-all}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:40px 0}
+@media(max-width:760px){
+ nav{display:none}
+ .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:48px;padding-bottom:64px}
+ .avatar{order:-1;width:120px;height:120px;border-radius:24px}
+ .grid{grid-template-columns:1fr}
+ .year{grid-template-columns:1fr;gap:14px}.year>b{position:static;font-size:24px}
+ section{padding-top:60px}
+}
+@media print{
+ :root,:root[data-theme=dark]{--bg:#fff;--surface:#fff;--ink:#000;--muted:#333;--line:#ccc;--accent:#2a33b8;--soft:#eee}
+ .bar,#fiber{display:none}
+ .hero .wrap{padding:0 24px 16px;grid-template-columns:1fr 130px}.avatar{width:130px;height:130px;box-shadow:none}
+ h1{font-size:40px}section{padding-top:24px}.pub,.card{break-inside:avoid;padding:14px 18px}
+ .year>b{position:static}.contact{display:none}
+}
+</style>
 </head>
 <body>
- 
-<div class="wrap">
-  <header>
-    <img src="assets/avatar.jpeg" alt="Wataru Kohno" class="avatar" />
-    <h1>Wataru Kohno</h1>
-    <div class="meta">
-      <span>📍 Kawasaki, Japan</span>
-      <a href="mailto:wataru.kohno@gmail.com">wataru.kohno@gmail.com</a>
-      <a href="https://www.linkedin.com/in/wkohno" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://scholar.google.com/citations?user=-o4nExgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-      <a href="https://www.nec-labs.com/research/optical-networking-sensing/people/wataru-kohno/" target="_blank" rel="noopener noreferrer">NEC Labs Profile</a>
-      <a href="./ja/index.html" aria-label="Go to Japanese page">Japanese</a>
-    </div>
-  </header>
- 
-  <section id="about">
-    <h2>About</h2>
-    <p class="desc">
-      Researcher researching in fiber-optic and acoustic sensing technologies, with a background in
-      distributed acoustic sensing (DAS), signal processing, and physics-based modeling. Currently at NEC Corporation,
-      developing scalable sensing systems that transform standard optical fibers into large-scale, passive sensor
-      arrays for infrastructure monitoring, security, and environmental observation.
-    </p>
-  </section>
- 
-  <section id="research-focus">
-    <h2>Research Focus</h2>
-    <div class="card">
-      <ul class="bullets">
-        <li>Distributed fiber-optic sensing (DFOS), especially distributed acoustic sensing (DAS)</li>
-        <li>Fiber-optic acoustic recognition and AI-enhanced sensing for infrastructure monitoring</li>
-        <li>Advanced vibrometry and vibration sensing techniques</li>
-        <li>Applications: Perimeter security, seismic monitoring, and infrastructure protection</li>
-      </ul>
-    </div>
-  </section>
- 
-  <section id="expertise">
-    <h2>Research Expertise</h2>
-    <div class="tab-container">
-      <div class="tab-nav">
-        <button class="tab-btn active" onclick="openTab(event, 'optical')">Optical Systems</button>
-        <button class="tab-btn" onclick="openTab(event, 'signal')">Signal Processing &amp; AI</button>
-        <button class="tab-btn" onclick="openTab(event, 'tools')">Practical Skills</button>
-        <button class="tab-btn" onclick="openTab(event, 'physics')">Theoretical Physics</button>
-      </div>
- 
-      <div id="optical" class="tab-content active">
-        <div style="font-weight: 600; margin-bottom: 10px; color: var(--accent);">
-          Optical Sensing &amp; Physical Systems
-        </div>
-        <ul class="bullets">
-          <li>Distributed acoustic sensing (DAS) and &phi;-OTDR</li>
-          <li>Fiber-optic vibrometry and acoustic sensing systems</li>
-          <li>Signal acquisition and system modeling for sensing devices</li>
-        </ul>
-      </div>
- 
-      <div id="physics" class="tab-content">
-        <div style="font-weight: 600; margin-bottom: 10px; color: var(--accent);">
-          Theoretical &amp; Mathematical Physics
-        </div>
-        <ul class="bullets">
-          <li>Quantum field theory and many-body theory</li>
-          <li>Superconductivity and vortex physics</li>
-          <li>Bose–Einstein condensates and quantum gases</li>
-          <li>Generalizing quantum statistical principles for correlated phenomena</li>
-        </ul>
-      </div>
- 
-      <div id="signal" class="tab-content">
-        <div style="font-weight: 600; margin-bottom: 10px; color: var(--accent);">
-          Signal Processing &amp; Machine Learning
-        </div>
-        <ul class="bullets">
-          <li>Time–frequency analysis and spectral methods</li>
-          <li>Acoustic signal processing and feature extraction</li>
-          <li>Physics-aware data generation and sound event classification</li>
-          <li>Integration of ML models with physical sensing constraints</li>
-        </ul>
-      </div>
- 
-      <div id="tools" class="tab-content">
-        <div style="font-weight: 600; margin-bottom: 10px; color: var(--accent);">
-          Numerical Calculation &amp; Tools
-        </div>
-        <ul class="bullets">
-          <li>Numerical simulation and modeling of physical systems</li>
-          <li>Python for data analysis, prototyping, and ML (PyTorch/NumPy)</li>
-          <li>Data assimilation and model-based inference</li>
-          <li>LaTeX for scientific writing and high-impact publication</li>
-        </ul>
-      </div>
-    </div>
-  </section>
- 
- 
-  
-  <section id="publications">
-    <h2>Recent Primary Publications</h2>
-    
- 
-    <div class="card">
-      <div class="item-header">
-        <!-- No public link yet -->
-        <span class="item-title">
-          Underwater Acoustic Semantic Data Transmission over an 80-km Distributed Fiber-Optic Sensing Link
-        </span>
-        <span class="item-venue">ECOC 2026 (Accepted)</span>
-      </div>
-      <p class="desc">
-        Demonstrated semantic scene-graph transmission over an 80-km underwater DAS-based fiber-optic sensing link with an ultra-low bit error rate.
-      </p>
-    </div>
-  
-    <div class="card">
-      <div class="item-header">
-        <a href="https://www.nec-labs.com/blog/multi-fiber-multi-das-array-system-with-clock-free-synchronization/" class="item-title" target="_blank" rel="noopener noreferrer">
-          Multi-Fiber/Multi-DAS Array System with Clock-Free Synchronization
-        </a>
-        <span class="item-venue">OECC 2026 </span>
-      </div>
-      <p class="desc">
-        Demonstrated a multi-fiber, multi-DAS array system achieving sample-level synchronization across independent sensors without additional hardware.
-      </p>
-    </div>
-    
-    <div class="card">
-  <div class="item-header">
-    <a href="https://ieeexplore.ieee.org/document/11462496" class="item-title" target="_blank" rel="noopener noreferrer">
-      MIX-CLAP: Adaptive Fusion of Knowledge-Distilled Audio Embeddings for Noise-Aware Audio-Language Models
-    </a>
-    <span class="item-venue">ICASSP 2026</span>
-  </div>
-  <p class="desc">
-    Proposed Mix-CLAP, a computationally efficient, noise-aware CLAP model that fuses clean/noise-distilled
-    lightweight audio encoders.
-  </p>
-  </div>
- 
-    <div class="card">
-      <div class="item-header">
-        <a href="https://ieeexplore.ieee.org/document/11190853" class="item-title" target="_blank" rel="noopener noreferrer">
-          Multiple Sensor-head Phase-sensitive &phi;-OTDR Laser Vibrometer
-        </a>
-        <span class="item-venue">CLEO 2025</span>
-      </div>
-      <p class="desc">
-        Proposed a multi–sensor-head architecture that enables scalable distributed acoustic sensing with remote laser sensing.
-      </p>
-    </div>
- 
-    <div class="card">
-      <div class="item-header">
-        <a href="https://ieeexplore.ieee.org/document/10887613" class="item-title" target="_blank" rel="noopener noreferrer">
-          Text-guided Device-realistic Sound Generation for Fiber-based Sound Event Classification
-        </a>
-        <span class="item-venue">ICASSP 2025</span>
-      </div>
-      <p class="desc">
-        Introduced text-guided synthetic data generation that preserves key characteristics of fiber-optic acoustic sensing systems.
-      </p>
-    </div>
- 
-    <div class="card">
-      <div class="item-header">
-        <a href="https://ieeexplore.ieee.org/document/11046548" class="item-title" target="_blank" rel="noopener noreferrer">
-          Underwater Acoustic OFDM Transmission over Optical Fiber with DAS
-        </a>
-        <span class="item-venue">OFC 2025</span>
-      </div>
-      <p class="desc">
-        Demonstrated underwater acoustic data transmission using DAS-enabled optical fiber in a real underwater environment.
-      </p>
-    </div>
-  </section>
- 
-  <section id="education">
-    <h2>Education</h2>
-    <div class="card">
-      <div class="item-header">
-        <span class="item-title">Ph.D. in Condensed Matter Physics</span>
-        <span class="item-venue">Hokkaido University</span>
-      </div>
-      <div class="item-meta">JSPS Research Fellow (DC2) | Japan</div>
-      <p class="desc">
-        Theoretical research on phase transitions, superconductivity, and Bose–Einstein condensates (BECs) using quantum field theory
-        and statistical physics. Generalized established theories based on fundamental quantum statistical principles and applied them
-        to strongly correlated phenomena:
-      </p>
-      <ul class="bullets">
-        <li><strong>Superconducting Vortex Systems:</strong> Developed approaches beyond Eilenberger and Ginzburg–Landau theories.</li>
-        <li><strong>Weakly Interacting BECs:</strong> Applied methods beyond Gross–Pitaevskii and Bogoliubov approximations.</li>
-      </ul>
-    </div>
-  </section>
- 
-  <section id="phd-work">
-    <h2>Selected PhD Works</h2>
- 
-    <div class="card">
-      <div class="item-header">
-        <a href="https://doi.org/10.7566/JPSJ.85.083705" class="item-title" target="_blank" rel="noopener noreferrer">
-          Hall Effect in the Abrikosov Lattice of Type-II Superconductors
-        </a>
-        <span class="item-venue">JPSJ 2016 • Editors’ Choice</span>
-      </div>
-      <p class="desc">
-        Theoretical study of vortex charging and Hall response in an Abrikosov vortex lattice, based on augmented quasiclassical equations of superconductivity.
-      </p>
-      <div style="margin-top:10px;">
-        <a href="https://doi.org/10.7566/JPSJ.85.083705" class="doi-link" target="_blank" rel="noopener noreferrer">
-          DOI: 10.7566/JPSJ.85.083705
-        </a>
-      </div>
-    </div>
- 
-    <div class="card">
-      <div class="item-header">
-        <a href="https://doi.org/10.7566/JPSJ.87.034002" class="item-title" target="_blank" rel="noopener noreferrer">
-          Ground-State Wave Function in M-Component Miscible BECs
-        </a>
-        <span class="item-venue">JPSJ 2018</span>
-      </div>
-      <p class="desc">
-        Developed a variational many-body ground-state description beyond mean-field for multi-component miscible Bose–Einstein condensates,
-        incorporating correlation effects and stability analysis.
-      </p>
-      <div style="margin-top:10px;">
-        <a href="https://doi.org/10.7566/JPSJ.87.034002" class="doi-link" target="_blank" rel="noopener noreferrer">
-          DOI: 10.7566/JPSJ.87.034002
-        </a>
-      </div>
-    </div>
-  </section>
- 
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="card" style="text-align: center;">
-      <p class="desc">Best way to reach me:</p>
-      <p style="font-size: 1.1rem;">
-        📧 <a href="mailto:wataru.kohno@gmail.com" style="color: var(--accent); text-decoration: none;">
-          wataru.kohno@gmail.com
-        </a>
-      </p>
-    </div>
-  </section>
- 
-  <footer>
-    © <span id="year"></span> Wataru Kohno • GitHub Pages • Built with HTML/CSS/JS
-  </footer>
-</div>
- 
+<div class="bar"><div class="wrap"><a class="brand" href="#top">Wataru Kohno</a><nav><a href="#focus">Focus</a><a href="#expertise">Expertise</a><a href="#publications">Publications</a><a href="#education">Education</a></nav>
+<div class="tools"><a href="ja/index.html">日本語</a><button id="theme" type="button" aria-label="Toggle dark mode">◐</button></div></div></div>
+<header class="hero" id="top"><canvas id="fiber" aria-hidden="true"></canvas><div class="wrap">
+<div><span class="eyebrow">Researcher at NEC Corporation · Kawasaki, Japan</span><h1>Wataru Kohno</h1><p class="lead">Researcher working on fiber-optic and acoustic sensing technologies, with a background in distributed acoustic sensing (DAS), signal processing, and physics-based modeling. Currently at NEC Corporation, developing scalable sensing systems that transform standard optical fibers into large-scale, passive sensor arrays for infrastructure monitoring, security, and environmental observation.</p>
+<div class="links"><a class="primary" href="mailto:wataru.kohno@gmail.com">wataru.kohno@gmail.com</a>
+<a href="https://scholar.google.com/citations?user=-o4nExgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+<a href="https://www.linkedin.com/in/wkohno" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://www.nec-labs.com/research/optical-networking-sensing/people/wataru-kohno/" target="_blank" rel="noopener noreferrer">NEC Labs Profile</a></div></div>
+<img class="avatar" src="assets/avatar.jpeg" alt="Wataru Kohno">
+</div></header>
+<main class="wrap">
+<section id="focus"><div class="head"><span>01</span><h2>Research Focus</h2></div><div class="grid focus"><div class="card"><i>01</i><div>Distributed fiber-optic sensing (DFOS), especially distributed acoustic sensing (DAS)</div></div><div class="card"><i>02</i><div>Fiber-optic acoustic recognition and AI-enhanced sensing for infrastructure monitoring</div></div><div class="card"><i>03</i><div>Advanced vibrometry and vibration sensing techniques</div></div><div class="card"><i>04</i><div>Applications: Perimeter security, seismic monitoring, and infrastructure protection</div></div></div></section>
+<section id="expertise"><div class="head"><span>02</span><h2>Research Expertise</h2></div><div class="grid"><div class="card"><h3>Optical Sensing & Physical Systems</h3><ul><li>Distributed acoustic sensing (DAS) and φ-OTDR</li><li>Fiber-optic vibrometry and acoustic sensing systems</li><li>Signal acquisition and system modeling for sensing devices</li></ul></div><div class="card"><h3>Signal Processing & Machine Learning</h3><ul><li>Time–frequency analysis and spectral methods</li><li>Acoustic signal processing and feature extraction</li><li>Physics-aware data generation and sound event classification</li><li>Integration of ML models with physical sensing constraints</li></ul></div><div class="card"><h3>Numerical Calculation & Tools</h3><ul><li>Numerical simulation and modeling of physical systems</li><li>Python for data analysis, prototyping, and ML (PyTorch/NumPy)</li><li>Data assimilation and model-based inference</li><li>LaTeX for scientific writing and high-impact publication</li></ul></div><div class="card"><h3>Theoretical & Mathematical Physics</h3><ul><li>Quantum field theory and many-body theory</li><li>Superconductivity and vortex physics</li><li>Bose–Einstein condensates and quantum gases</li><li>Generalizing quantum statistical principles for correlated phenomena</li></ul></div></div></section>
+<section id="publications"><div class="head"><span>03</span><h2>Recent Primary Publications</h2></div><div class="year"><b>2027</b><div><div class="pub"><div class="tags"><span>OFC 2027</span><span>Accepted</span></div><h3>D-FADAR: Distributed Fiber-optic Acoustic Detection And Ranging of Non-emitting Objects</h3><p>Combines active acoustic probing with a distributed fiber-optic receiving aperture to detect and range non-emitting objects.</p></div></div></div><div class="year"><b>2026</b><div><a class="pub" href="https://www.nec-labs.com/blog/over-80-km-transmission-of-image-derived-semantic-data-via-a-distributed-fiber-optic-acoustic-sensing-link/" target="_blank" rel="noopener noreferrer"><div class="tags"><span>ECOC 2026</span><span>Published</span><em>↗</em></div><h3>Over-80-km Transmission of Image-Derived Semantic Data via a Distributed Fiber-Optic Acoustic Sensing Link</h3><p>Demonstrated semantic scene-graph transmission over an underwater DAS-based fiber-optic sensing link of more than 80 km with an ultra-low bit error rate.</p></a><a class="pub" href="https://www.nec-labs.com/blog/multi-fiber-multi-das-array-system-with-clock-free-synchronization/" target="_blank" rel="noopener noreferrer"><div class="tags"><span>OECC 2026</span><em>↗</em></div><h3>Multi-Fiber/Multi-DAS Array System with Clock-Free Synchronization</h3><p>Demonstrated a multi-fiber, multi-DAS array system achieving sample-level synchronization across independent sensors without additional hardware.</p></a><a class="pub" href="https://ieeexplore.ieee.org/document/11462496" target="_blank" rel="noopener noreferrer"><div class="tags"><span>ICASSP 2026</span><em>↗</em></div><h3>MIX-CLAP: Adaptive Fusion of Knowledge-Distilled Audio Embeddings for Noise-Aware Audio-Language Models</h3><p>Proposed Mix-CLAP, a computationally efficient, noise-aware CLAP model that fuses clean/noise-distilled lightweight audio encoders.</p></a></div></div><div class="year"><b>2025</b><div><a class="pub" href="https://ieeexplore.ieee.org/document/11190853" target="_blank" rel="noopener noreferrer"><div class="tags"><span>CLEO 2025</span><em>↗</em></div><h3>Multiple Sensor-head Phase-sensitive φ-OTDR Laser Vibrometer</h3><p>Proposed a multi–sensor-head architecture that enables scalable distributed acoustic sensing with remote laser sensing.</p></a><a class="pub" href="https://ieeexplore.ieee.org/document/10887613" target="_blank" rel="noopener noreferrer"><div class="tags"><span>ICASSP 2025</span><em>↗</em></div><h3>Text-guided Device-realistic Sound Generation for Fiber-based Sound Event Classification</h3><p>Introduced text-guided synthetic data generation that preserves key characteristics of fiber-optic acoustic sensing systems.</p></a><a class="pub" href="https://ieeexplore.ieee.org/document/11046548" target="_blank" rel="noopener noreferrer"><div class="tags"><span>OFC 2025</span><em>↗</em></div><h3>Underwater Acoustic OFDM Transmission over Optical Fiber with Distributed Acoustic Sensing</h3><p>Demonstrated underwater acoustic data transmission using DAS-enabled optical fiber in a real underwater environment.</p></a></div></div></section>
+<section id="education"><div class="head"><span>04</span><h2>Education</h2></div><div class="card"><h3>Ph.D. in Condensed Matter Physics</h3><div class="meta">Hokkaido University · JSPS Research Fellow (DC2) | Japan</div><p>Theoretical research on phase transitions, superconductivity, and Bose–Einstein condensates (BECs) using quantum field theory and statistical physics. Generalized established theories based on fundamental quantum statistical principles and applied them to strongly correlated phenomena:</p><ul><li><strong>Superconducting Vortex Systems:</strong> Developed approaches beyond Eilenberger and Ginzburg–Landau theories.</li><li><strong>Weakly Interacting BECs:</strong> Applied methods beyond Gross–Pitaevskii and Bogoliubov approximations.</li></ul></div></section>
+<section id="phd-work"><div class="head"><span>05</span><h2>Selected PhD Works</h2></div><div class="grid"><a class="card" href="https://doi.org/10.7566/JPSJ.85.083705" target="_blank" rel="noopener noreferrer"><div class="meta">JPSJ 2016 · Editors’ Choice</div><h3>Hall Effect in the Abrikosov Lattice of Type-II Superconductors</h3><p>Theoretical study of vortex charging and Hall response in an Abrikosov vortex lattice, based on augmented quasiclassical equations of superconductivity.</p><span class="doi">DOI: 10.7566/JPSJ.85.083705 ↗</span></a><a class="card" href="https://doi.org/10.7566/JPSJ.87.034002" target="_blank" rel="noopener noreferrer"><div class="meta">JPSJ 2018</div><h3>Ground-State Wave Function in M-Component Miscible BECs</h3><p>Developed a variational many-body ground-state description beyond mean-field for multi-component miscible Bose–Einstein condensates, incorporating correlation effects and stability analysis.</p><span class="doi">DOI: 10.7566/JPSJ.87.034002 ↗</span></a></div></section>
+<div class="contact"><p>Best way to reach me</p><a href="mailto:wataru.kohno@gmail.com">wataru.kohno@gmail.com</a></div>
+<footer>© <span id="year"></span> Wataru Kohno</footer>
+</main>
 <script>
-  function openTab(evt, tabName) {
-    var i, tabcontent, tablinks;
-    tabcontent = document.getElementsByClassName("tab-content");
-    for (i = 0; i < tabcontent.length; i++) {
-      tabcontent[i].style.display = "none";
-      tabcontent[i].classList.remove("active");
-    }
-    tablinks = document.getElementsByClassName("tab-btn");
-    for (i = 0; i < tablinks.length; i++) {
-      tablinks[i].className = tablinks[i].className.replace(" active", "");
-    }
-    document.getElementById(tabName).style.display = "block";
-    document.getElementById(tabName).classList.add("active");
-    evt.currentTarget.className += " active";
+const root=document.documentElement,btn=document.getElementById('theme');
+btn.onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}draw(last)};
+document.getElementById('year').textContent=new Date().getFullYear();
+const c=document.getElementById('fiber'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let last=0,visible=true;
+function size(){const d=devicePixelRatio||1;c.width=c.clientWidth*d;c.height=c.clientHeight*d;x.setTransform(d,0,0,d,0,0);draw(last)}
+function draw(t){
+ const w=c.clientWidth,h=c.clientHeight,rgb=getComputedStyle(root).getPropertyValue('--trace');
+ x.clearRect(0,0,w,h);
+ for(let i=0;i<9;i++){
+  x.beginPath();x.strokeStyle=`rgba(${rgb},${.12+i*.045})`;x.lineWidth=1;
+  const base=h*.55+i*h*.05;
+  for(let p=0;p<=w;p+=3){
+   const u=p/w,center=(t*.00009+i*.035)%1.4-.2,env=Math.exp(-((u-center)**2)/.004);
+   const y=base+Math.sin(p*.012+i+t*.0006)*3+env*Math.sin(p*.11-t*.006)*24;
+   p?x.lineTo(p,y):x.moveTo(p,y);
   }
-  document.getElementById("year").textContent = new Date().getFullYear();
+  x.stroke();
+ }
+}
+function tick(t){if(visible){last=t;draw(t)}requestAnimationFrame(tick)}
+new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(c);
+addEventListener('resize',size);size();if(!still)requestAnimationFrame(tick);
 </script>
 </body>
 </html>
